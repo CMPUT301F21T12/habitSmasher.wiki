@@ -8,4 +8,4 @@ So you're ready to work on a new ticket... where do you start?
 
 3. Start working!
 
-Once you are finished with your work, follow ___ for next steps.
+Once you are finished with your work, follow [this](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow#coding-workflow) for next steps.
