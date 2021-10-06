@@ -15,6 +15,8 @@ In your pull request...
 * **Comment** any high-level design decisions and/or complicated parts of your code to help reviewers (this is **not** the same as code comments)
 * **Avoid big pull requests**! It is much easier to review small, concentrated PRs, rather than large PRs that implement your whole feature/ticket in one go.
 
+After **merging**, make sure to **delete** your feature branch (Github gives you the option) to limit the number of active branches in the project.
+
 ### Reviewing pull requests
 When **reviewing** pull requests, here are things to keep in mind:
 * If the code is in a "**mergeable**" state, **approve** the pull request
