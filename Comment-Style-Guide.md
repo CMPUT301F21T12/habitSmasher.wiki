@@ -27,3 +27,5 @@ public Image getImage(URL url, String name) {
     }
 }
 ```
+
+**Note**: Alternatively, if you start typing a comment block (/**) in Android Studio above a method, it will autofill a template of the javadoc comment.
