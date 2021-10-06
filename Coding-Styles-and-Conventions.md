@@ -1,15 +1,15 @@
 ### Class names
-Class names should be **camel-case** with a leading **capital**: `MyClass`
+Class names should be **camelCase** with a leading **capital**: `MyClass`
 ### Method names
-Method names should be **camel-case**: `myAmazingMethod`
+Method names should be **camelCase**: `myAmazingMethod`
 ### Variable names
-Variable names should be **camel-case**: `myLocalVariable`
+Variable names should be **camelCase**: `myLocalVariable`
 ### Field names
-Field names should be **camel-case** with a leading **underscore**: `_myFieldVariable`
+Field names should be **camelCase** with a leading **underscore**: `_myFieldVariable`
 ### Constant names
 Constant names should be **all capital letters** separating words with **underscores**: `THIS_IS_A_CONSTANT`
 ### Test class names
-Test class names should be **camel-case** with a leading **capital**, ending with **Test**: `MyClassTest`
+Test class names should be **camelCase** with a leading **capital**, ending with **Test**: `MyClassTest`
 ### Test case names
 Test case names should follow the following template: **method_condition_expecation**
 
