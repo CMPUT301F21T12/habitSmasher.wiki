@@ -26,11 +26,13 @@ public class MyAwesomeJavaClass {
     private String THIS_IS_A_CONSTANT = "an example constant";
     private String _myFieldVariable = "an example field (global) variable";
 
+    // an example constructor
     public MyAwesomeJavaClass(String someAttribute) {
         _myFieldVariable = someAttribute;
     }
-
-    public int myAmazingMethod {
+    
+    // an example method
+    public void myAmazingMethod {
         int myLocalVariable = 0;
     }
 }
