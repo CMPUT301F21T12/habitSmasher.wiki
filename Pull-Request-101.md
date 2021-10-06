@@ -23,3 +23,4 @@ When reviewing pull requests, here are things to keep in mind:
 ### Things to note
 * Pull request feedback is **not** personal, the team just wants the best version of code to be merged
 * If someone takes the time to comment on your PR, you should at least address their concerns before merging
+* If you update your PR with a new commit, any existing approvals will be gone
