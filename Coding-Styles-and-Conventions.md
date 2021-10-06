@@ -21,7 +21,7 @@ If I want to test the **divide** method in **MyClass**, I could name my test cas
 This allows for someone reading your code to just read your test name and know exactly what this test should be testing!
 
 ### Example Java class
-```
+```java
 public class MyAwesomeJavaClass {
     private String THIS_IS_A_CONSTANT = "an example constant";
     private String _myFieldVariable = "an example field (global) variable";
