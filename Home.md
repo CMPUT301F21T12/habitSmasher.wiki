@@ -11,3 +11,6 @@ Welcome to the team wiki!
 ### Tips and Tricks
 * [Pull request 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Pull-Request-101)
 * [Git 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Git-101)
+
+### Resources
+* []()
