@@ -18,6 +18,8 @@ If I want to test the **divide** method in **MyClass**, I could name my test cas
 * `divide_twoNegativeNumbers_expectsCorrectPositiveResult`
 * `divide_byZero_expectsException`
 
+This allows for someone reading your code to just read your test name and know exactly what this test should be testing!
+
 ### Example Java class
 ```
 public class MyAwesomeJavaClass {
