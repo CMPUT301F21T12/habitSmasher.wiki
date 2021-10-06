@@ -11,7 +11,7 @@ Constant names should be **all capital letters** separating words with **undersc
 ### Test class names
 Test class names should be **camel-case** with a leading **capital**, ending with **Test**: `MyClassTest`
 ### Test case names
-Test case names should follow the following template: **function_condition_expecation**
+Test case names should follow the following template: **method_condition_expecation**
 
 If I want to test the **divide** method in **MyClass**, I could name my test cases as the following
 * `divide_twoPositiveNumbers_expectsCorrectResult`
