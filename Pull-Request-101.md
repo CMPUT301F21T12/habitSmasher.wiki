@@ -16,6 +16,5 @@ In your pull request...
 When reviewing pull requests, here are things to keep in mind:
 * If the code is in a "mergeable" state, **approve** the pull request
 * If the code has a bug or something clearly wrong, use the **request changes** feature to highlight what needs fixing
-* If the code has minor styling issues, it's not a big deal, still **approve** the pull request but leave a comment
-** The PR owner can then have a follow-up PR addressing any minor styling issues to clean up
+* If the code has minor styling issues, it's not a big deal, still **approve** the pull request but leave a meaningful comment. The PR owner can then have a follow-up PR addressing any minor styling issues to clean up.
 
