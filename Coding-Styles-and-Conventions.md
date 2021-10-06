@@ -9,7 +9,7 @@ Field names should be **camelCase** with a leading **underscore**: `_myFieldVari
 ### Constant names
 Constant names should be **all capital letters** separating words with **underscores**: `THIS_IS_A_CONSTANT`
 ### Test class names
-Test class names should be **camelCase** with a leading **capital**, ending with **Test**: `MyClassTest`
+Test class names should be **camelCase** with a leading **capital**, which includes the class you are testing, ending with **Test**: `MyClassTest`
 ### Test case names
 Test case names should follow the following template: **method_condition_expecation**
 
