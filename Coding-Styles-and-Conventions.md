@@ -32,7 +32,7 @@ public class MyAwesomeJavaClass {
     }
     
     // an example method
-    public void myAmazingMethod {
+    public void myAmazingMethod() {
         int myLocalVariable = 0;
     }
 }
