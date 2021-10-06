@@ -1,1 +1,13 @@
-Welcome to the InterestingRespectfulProfessional wiki!
+Welcome to the team wiki!
+
+### Workflows
+* [Getting started](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Getting-Started-Workflow)
+* [Development workflow](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow)
+
+### Styles
+* [Coding styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Coding-Styles-and-Conventions)
+* [Comment styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Comment-Style-Guide)
+
+### Tips and Tricks
+* [Pull request 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Pull-Request-101)
+* [Git 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Git-101)
