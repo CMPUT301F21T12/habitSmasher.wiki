@@ -7,6 +7,7 @@ Before your PR, make sure to have considered the following:
 * Must have relevant **unit/UI tests** associated with the code change
 * Make sure there are **no commented out blocks/lines** of code
 * Make sure there are **no print statements** to the console
+* Make sure you've added relevant comments + function/file headers in `javadoc` format
 * **Run all the tests** in the project to make sure you haven't broken anything (don't just run your own tests)
 * Make sure the project **compiles**
 
