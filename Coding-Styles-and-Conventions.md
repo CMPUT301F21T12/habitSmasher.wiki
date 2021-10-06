@@ -17,3 +17,19 @@ If I want to test the **divide** method in **MyClass**, I could name my test cas
 * `divide_twoPositiveNumbers_expectsCorrectResult`
 * `divide_twoNegativeNumbers_expectsCorrectPositiveResult`
 * `divide_byZero_expectsException`
+
+### Example Java class
+```
+public class MyAwesomeJavaClass {
+    private String THIS_IS_A_CONSTANT = "an example constant";
+    private String _myFieldVariable = "an example field (global) variable";
+
+    public MyAwesomeJavaClass(String someAttribute) {
+        _myFieldVariable = someAttribute;
+    }
+
+    public int myAmazingMethod {
+        int myLocalVariable = 0;
+    }
+}
+```
