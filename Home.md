@@ -7,11 +7,14 @@ Welcome to the team wiki!
 ### Project management
 * [Sprint planning](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Sprint-planning)
 * [User stories](https://github.com/CMPUT301F21T12/habitSmasher/wiki/User-story-101)
-* [Figma](https://www.figma.com/files/team/1028351704578354351/CMPUT301?fuid=1028351699323807374) storyboard + mockups
 
 ### Styles
 * [Coding styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Coding-Styles-and-Conventions)
 * [Comment styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Comment-Style-Guide)
+
+### Documentation
+* [CRC cards](https://github.com/CMPUT301F21T12/habitSmasher/wiki/CRC-cards)
+* [Figma](https://www.figma.com/files/team/1028351704578354351/CMPUT301?fuid=1028351699323807374) storyboard + mockups
 
 ### Tips and Tricks
 * [Pull request 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Pull-Request-101)
