@@ -6,6 +6,6 @@ So you just picked up a new ticket... where do you start?
     2. `git fetch && git pull`: This grabs the latest changes from **main**, in case you are out of date
     3. `git checkout -b BRANCH_NAME`: This creates your feature branch off of master. Make sure you have your name and ticket number as your branch name (i.e. rudy 4)
 
-3. Start working! You can follow the [coding workflow](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow#coding-workflow) if you're stuck.
+3. Start working locally on your feature branch! You can follow the [coding workflow](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow#coding-workflow) if you're stuck.
 
 Once you are finished with your work, create a pull request following the [PR 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Pull-Request-101) guide.
