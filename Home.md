@@ -4,6 +4,9 @@ Welcome to the team wiki!
 * [Getting started](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Getting-Started-Workflow)
 * [Development workflow](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow)
 
+### Project management
+* [User stories](https://github.com/CMPUT301F21T12/habitSmasher/wiki/User-story-101)
+
 ### Styles
 * [Coding styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Coding-Styles-and-Conventions)
 * [Comment styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Comment-Style-Guide)
