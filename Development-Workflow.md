@@ -1,9 +1,9 @@
 So you're actively working on a ticket, here are some ideas and steps to keep in mind:
 
 ### Coding workflow
-1. Write some unit tests to categorize your problem (this is your **red** test)
-2. Implement a solution to the ticket, following the design you sketched in your test
-3. Run the **red** test, hopefully, it goes **green**. This means your back-end is working as intended!
+1. Write some unit tests to categorize your problem, these tests will obviously **fail** at this point as we haven't implemented the code yet (this is your **red** test)
+2. Implement the code to solve the problem in the ticket, following the design you sketched out in your red test
+3. Run the **red** test, hopefully, it goes **green**. This allows for quick feedback of your changes, ensuring your back-end is working as intended!
 4. Add any UI elements to tie it to the back-end changes
 5. Commit your changes to your feature branch
 
