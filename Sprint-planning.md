@@ -2,3 +2,5 @@
 | Sprint number  | Stories planned | Story points planned | Stories completed | Story points completed | Difference | Velocity |
 | ------------- | ------------- | --- | --- | --- | --- | --- |
 | 1  | 6 stories | 15 story points| - | - | - | - |
+
+At the next sprint retro/planning meeting, go through the first week's sprint and plan out 2-3 more sprints in the future.
