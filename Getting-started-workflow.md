@@ -1,4 +1,4 @@
-So you're ready to work on a new ticket... where do you start?
+So you just picked up a new ticket... where do you start?
 
 1. Make sure to assign **yourself** to the ticket, and move it to the correct column on the Kanban board
 2. Create a **feature branch** off of *main*
