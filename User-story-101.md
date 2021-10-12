@@ -4,6 +4,7 @@ So we missed a requirement (not surprising) and you need to add another story to
 * Use the provided "**Feature Request**" template when adding a new issue
 * Write the user statement in *plain English*, no technical jargon
 * Fill in any technical requirements in the issue description, include screenshots when possible
+* Add the appropriate **labels** (including story sizing) and assign it to the relevant **sprint** + **milestone**
 
 ### Story sizing
 Stories should be sized according to the **Fibonacci** sequence:
