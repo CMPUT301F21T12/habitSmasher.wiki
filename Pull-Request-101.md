@@ -11,7 +11,7 @@ Before your PR, make sure to have considered the following:
 * **Run all the tests** in the project to make sure you haven't broken anything (don't just run your own tests)
 * Make sure the project **compiles**
 
-In your pull request...
+### Pull request contents
 * Have a descriptive **title** specific to your change (don't just title it: Ticket #5)
 * **Comment** any high-level design decisions and/or complicated parts of your code to help reviewers (this is **not** the same as code comments)
 * **Avoid big pull requests**! It is much easier to review small, concentrated PRs, rather than large PRs that implement your whole feature/ticket in one go.
