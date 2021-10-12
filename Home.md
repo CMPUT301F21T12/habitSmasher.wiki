@@ -1,8 +1,8 @@
 Welcome to the team wiki!
 
 ### Workflows
-* [Getting started](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Getting-Started-Workflow)
-* [Development workflow](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow)
+1. [Getting started](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Getting-Started-Workflow)
+2. [Development workflow](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Development-Workflow)
 
 ### Project management
 * [Sprint planning](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Sprint-planning)
