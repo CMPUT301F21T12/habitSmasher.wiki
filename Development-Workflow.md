@@ -10,5 +10,5 @@ So you're actively working on a ticket, here are some ideas and steps to keep in
 ### Key points
 * Make sure you commit **frequently** with a descriptive commit message
 * When possible, try to follow TDD (Test Driven Development) where you write your tests first, and implement the code second
-* If you're stuck, communicate it **early**
+* If you're stuck, communicate it **early** so you can get unblocked
 * Add comments on any non-trivial piece of code, along with function/file headers (following `javadoc`)
