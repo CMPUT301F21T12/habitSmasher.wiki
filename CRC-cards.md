@@ -12,4 +12,11 @@ Collaborators: Habit list, User, Habit event, notification
 * Habit list (Julie)
 * User (Jacob)
 * Habit event (Jason)
+```
+Name: Habit Event
+Responsibilities: Store the relevant information of a specific habit event, such as the date of the event, its comment
+and its location.
+
+Collaborators: Habit, User
+```
 * Notification (Cam)
