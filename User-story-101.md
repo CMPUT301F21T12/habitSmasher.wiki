@@ -1,3 +1,4 @@
+### Creating a user story
 So we missed a requirement (not surprising) and you need to add another story to the backlog. Here are things to keep in mind when writing a story:
 
 * Use the provided "**Feature Request**" template when adding a new issue
