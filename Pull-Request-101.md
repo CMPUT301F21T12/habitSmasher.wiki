@@ -15,6 +15,7 @@ Before your PR, make sure to have considered the following:
 * Have a descriptive **title** specific to your change (don't just title it: Ticket #5)
 * **Comment** any high-level design decisions and/or complicated parts of your code to help reviewers (this is **not** the same as code comments)
 * **Avoid big pull requests**! It is much easier to review small, concentrated PRs, rather than large PRs that implement your whole feature/ticket in one go.
+* If your code change includes a UI element, include screenshots!
 * Add a line in the PR description like so: `Closes #<issue_number_here>`, this links your PR to the issue on the board!
 
 After **merging**, make sure to **delete** your feature branch (Github gives you the option) to limit the number of active branches in the project.
