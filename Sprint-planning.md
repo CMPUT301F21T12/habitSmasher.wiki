@@ -3,5 +3,5 @@
 | ------------- | ------------- | --- | --- | --- | --- | --- |
 | 1  | 6 stories | 15 story points| - | - | - | - |
 | 2  | 4 stories | 10 story points| - | - | - | - |
-| 3  | _ stories | _ story points| - | - | - | - |
-| 4  | _ stories | _ story points| - | - | - | - |
+| 3  | 5 stories | 15 story points| - | - | - | - |
+| 4  | 2 stories | 4 story points| - | - | - | - |
