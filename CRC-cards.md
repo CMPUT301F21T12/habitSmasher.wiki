@@ -7,7 +7,7 @@ Name: Habit
 Responsibilities: Store the attributes of a specific habit. 
 This includes a title, reason, date, and optional comment.
 
-Collaborators: Habit list, User, Habit event, notification
+Collaborators: Habit list, User, Habit event
 ```
 * Habit list (Julie)
 * User (Jacob)
