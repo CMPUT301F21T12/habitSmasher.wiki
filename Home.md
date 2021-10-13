@@ -14,7 +14,7 @@ Welcome to the team wiki!
 
 ### Documentation
 * [CRC cards](https://github.com/CMPUT301F21T12/habitSmasher/wiki/CRC-cards)
-* [Figma](https://www.figma.com/files/team/1028351704578354351/CMPUT301?fuid=1028351699323807374) storyboard + mockups
+* [Storyboard + UI mockups](https://www.figma.com/file/wF1szGnhmyzgFL3DMwP35R/HabitSmasher-Storyboard-Design)
 
 ### Tips and Tricks
 * [Pull request 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Pull-Request-101)
