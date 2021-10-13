@@ -22,7 +22,7 @@ Collaborators: Habit, User
 ```
 * Notification (Cam)
 ```
-Name: User
+Name: Notification
 
 Responsibilities: Represent a notification, such as a follow request. Store information specific 
 to some notifications (eg. a message would have the message attached, while a follow request would not)
