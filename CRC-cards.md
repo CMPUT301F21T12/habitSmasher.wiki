@@ -21,3 +21,18 @@ such as the date of the event, its comment and its location.
 Collaborators: Habit, User
 ```
 * Notification (Cam)
+```
+Name: User
+
+Responsibilities: Represent a notification, such as a follow request. Store information specific 
+to some notifications (eg. a message would have the message attached, while a follow request would not)
+
+Collaborators: User
+```
+
+
+
+
+
+
+
