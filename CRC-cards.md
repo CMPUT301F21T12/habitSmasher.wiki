@@ -13,9 +13,11 @@ Collaborators: Habit list, User, Habit event
 ```
 Name: User
 
-Responsibilities: Store the user's information, including first name, 
-last name, email, username, profile picture, number of followers and following, 
-notifications, along with the list of habits to completed for the day. 
+Responsibilities: Store the user's information, 
+including first name, last name, email, username, 
+profile picture, number of followers and following, 
+notifications, along with the list of habits to 
+completed for the day. 
 
 Collaborators: Habit list, Habit, Notification. 
 ```
