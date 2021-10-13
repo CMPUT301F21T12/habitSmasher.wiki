@@ -5,5 +5,3 @@
 | 2  | 4 stories | 10 story points| - | - | - | - |
 | 3  | _ stories | _ story points| - | - | - | - |
 | 4  | _ stories | _ story points| - | - | - | - |
-
-At the next sprint retro/planning meeting, go through the first week's sprint and plan out 2-3 more sprints in the future.
