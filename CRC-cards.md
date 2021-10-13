@@ -9,7 +9,7 @@ This includes a title, reason, date, and optional comment.
 
 Collaborators: Habit list, User, Habit event
 ```
-* Habit list (Julie)
+* Habit list
 ```
 Name: User
 
@@ -21,7 +21,7 @@ completed for the day.
 
 Collaborators: Habit list, Habit, Notification. 
 ```
-* Habit event (Jason)
+* Habit event
 ```
 Name: Habit Event
 
@@ -30,7 +30,7 @@ such as the date of the event, its comment and its location.
 
 Collaborators: Habit, User
 ```
-* Notification (Cam)
+* Notification
 ```
 Name: Notification
 
