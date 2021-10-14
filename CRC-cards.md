@@ -16,6 +16,7 @@ Name: Habit List
 Responsibilities: Store habits, as well as allow for habit interaction functionality.
 
 Collaborators: Habit
+```
 
 * User
 ```
