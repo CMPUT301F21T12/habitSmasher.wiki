@@ -1,6 +1,6 @@
 Here, you'll find a collection of all CRC cards relating to this project.
 
-* Habit
+### Habit
 ```
 Name: Habit
 
@@ -9,7 +9,7 @@ This includes a title, reason, date, and optional comment.
 
 Collaborators: Habit list, User, Habit event
 ```
-* Habit list
+### Habit list
 ```
 Name: Habit List
 
@@ -18,7 +18,7 @@ Responsibilities: Store habits, as well as allow for habit interaction functiona
 Collaborators: Habit
 ```
 
-* User
+### User
 ```
 Name: User
 
@@ -30,7 +30,7 @@ completed for the day.
 
 Collaborators: Habit list, Habit, Notification. 
 ```
-* Habit event
+### Habit event
 ```
 Name: Habit Event
 
@@ -39,7 +39,7 @@ such as the date of the event, its comment and its location.
 
 Collaborators: Habit, User
 ```
-* Notification
+### Notification
 ```
 Name: Notification
 
