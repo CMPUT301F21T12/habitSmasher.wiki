@@ -6,7 +6,7 @@ Welcome to the team wiki!
 
 ### Project management
 * [Sprint planning](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Sprint-planning)
-* [User stories](https://github.com/CMPUT301F21T12/habitSmasher/wiki/User-story-101)
+* [User story 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/User-story-101)
 
 ### Styles
 * [Coding styles](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Coding-Styles-and-Conventions)
