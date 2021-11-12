@@ -5,4 +5,4 @@
 | 2  | 6 stories | 16 story points| 3 stories | 7 story points | -3 stories, -9 story points | 5.5 points/sprint |
 | 3  | 7 stories | 23 story points | 4 stories | 13 story points | -3 stories, -10 story points | 10.3 points/sprint |
 | 4  | 7 stories | 17 story points | 5 stories | 16 story points | -2 stories, -1 story points | 10 points/sprint |
-| 5  | 6 stories | 13 story points | - | - | - | - |
+| 5  | 6 stories | 13 story points | 2 stories | 9 story points | -4 stories, -5 story points | 9.8 points/sprint |
