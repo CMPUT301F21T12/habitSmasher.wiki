@@ -22,7 +22,7 @@ Welcome to the team wiki!
 * [Git 101](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Git-101)
 
 ### Troubleshooting
-* [Unable to sign in with Google]()
+* [Unable to sign in with Google](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Unable-to-sign-in-with-Google)
 
 ### Resources
 * [Theme generators](https://github.com/CMPUT301F21T12/habitSmasher/wiki/Theme-generators)
