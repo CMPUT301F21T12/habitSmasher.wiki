@@ -4,7 +4,7 @@ Here are the steps to resolve this issue:
 * Open the project in Android Studio
 * Click on the **Gradle** tab on the right side
 * Find `signingReport` in the `Tasks/android` dropdown, if you are unable to find the dropdown follow this [link](https://stackoverflow.com/questions/67405791/gradle-tasks-are-not-showing-in-the-gradle-tool-window-in-android-studio-4-2)
-* Run this task (enter or double click it)
+* Run this task by double clicking it
 * The task should generate a `SHA1` key in your terminal window, **copy** this!
 * Go to the firebase console, click the gear icon on the left side, and go to **Project Settings**
 * Under the **general** tab, scroll down to to the **SDK setup and configuration** panel
