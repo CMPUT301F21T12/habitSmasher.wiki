@@ -9,4 +9,5 @@ Here are the steps to resolve this issue:
 * Go to the firebase console, click the gear icon on the left side, and go to **Project Settings**
 * Under the **general** tab, scroll down to to the **SDK setup and configuration** panel
 * Click `Add fingerprint` and paste your `SHA1` key here
-* Try logging in with Google, it should be working now!
+
+You should now be able to login with Google!
